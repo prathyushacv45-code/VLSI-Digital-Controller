@@ -1,0 +1,38 @@
+VLSI Digital Controller
+
+Project Overview
+
+A beginner-level digital logic design project using Verilog/SystemVerilog.
+
+Design Logic
+
+The output becomes 1 only when:
+
+- Reset = 0
+- Enable = 1
+- Input A = 1
+- Input B = 1
+
+Boolean Expression
+
+Y = NOT Reset AND Enable AND Input A AND Input B
+
+Project Files
+
+- "design.sv" – Digital logic design.
+- "testbench.sv" – Testbench for all 16 input combinations.
+
+Verification
+
+All 16 binary input combinations were simulated using EDA Playground. Expected and actual outputs matched.
+
+Tools Used
+
+- SystemVerilog
+- EDA Playground
+- Icarus Verilog
+- Google Sheets
+
+Note
+
+The practice dataset uses fictional synthetic data. Missing-value and invalid-value checks were performed separately in Google Sheets.
