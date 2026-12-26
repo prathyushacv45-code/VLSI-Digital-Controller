@@ -1,0 +1,30 @@
+module logic_design_tb;
+
+reg Reset, Enable, Input_A, Input_B;
+wire Output_Y;
+integer i;
+
+logic_design uut (
+    .Reset(Reset),
+    .Enable(Enable),
+    .Input_A(Input_A),
+    .Input_B(Input_B),
+    .Output_Y(Output_Y)
+);
+
+initial begin
+    $display("R E A B | Expected | Actual");
+
+    for (i = 0; i < 16; i = i + 1) begin
+        {Reset, Enable, Input_A, Input_B} = i;
+        #10;
+        $display("%b %b %b %b | %b | %b",
+        Reset, Enable, Input_A, Input_B,
+        ((~Reset) & Enable & Input_A & Input_B),
+        Output_Y);
+    end
+
+    $finish;
+end
+
+endmodule
