@@ -1,0 +1,8 @@
+"Item,Assumption",Item,Assumption
+"Reset,Active HIGH",Reset,Active HIGH
+"Enable,Active HIGH",Enable,Active HIGH
+"Input values,Only 0 or 1 accepted",Input values,Only 0 or 1 accepted
+"Missing values,Invalid; do not replace automatically",Missing values,Invalid; do not replace automatically
+"Output,Combinational logic",Output,Combinational logic
+"Clock,No clock input specified in the provided data dictionary",Clock,No clock input specified in the provided data dictionary
+"Logic expression,Y = NOT Reset AND Enable AND Input_A AND Input_B",Logic expression,Y = NOT Reset AND Enable AND Input_A AND Input_B
