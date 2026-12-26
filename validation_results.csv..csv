@@ -1,0 +1,4 @@
+test_id,test_case,expected ,observed ,pass_fail,evidence 
+T01,Normal input,1,1,pass,"EDA Playground simulation: T08, output = 1"
+T02,Missing or empty input ,invalid-missing input ,invalid-missing input ,pass ,Google sheet formula check - H18
+T03,Constraint violation ,invalid-value outside binary range ,invalid-value outside binary range ,pass ,Google sheet formula check-H19
